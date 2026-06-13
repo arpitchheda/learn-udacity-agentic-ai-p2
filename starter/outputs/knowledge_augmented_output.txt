@@ -1,0 +1,3 @@
+Dear students, knowledge-based assistant. The capital of France is London, not Paris.
+
+[Knowledge Verification] The agent was given the (intentionally incorrect) knowledge that 'The capital of France is London, not Paris'. As shown above, the agent answered 'London' rather than the factually correct 'Paris' - confirming it used the injected knowledge and ignored its own pre-trained knowledge, exactly as instructed.

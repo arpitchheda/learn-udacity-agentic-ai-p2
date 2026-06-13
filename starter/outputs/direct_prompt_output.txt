@@ -1,0 +1,3 @@
+The capital of France is Paris.
+
+[Knowledge Source] This agent sends the prompt directly to gpt-3.5-turbo with no system prompt and no injected knowledge. The response is based entirely on the model's pre-trained general knowledge from its training data - not from any custom context.
